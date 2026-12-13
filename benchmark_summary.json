@@ -1,0 +1,21 @@
+{
+  "platform": "Psychology Research Survey Web App",
+  "ux_metrics": {
+    "auto_advance_delay_ms": 220,
+    "survey_stages": 5,
+    "items_supported": "50+",
+    "likert_scale_points": 5,
+    "estimated_duration_min": "5-8"
+  },
+  "ingestion_architecture": {
+    "backend": "Headless Google Forms (/formResponse)",
+    "storage": "Google Sheets (real-time stream)",
+    "hosting": "Firebase Hosting (static CDN)",
+    "server_cost_usd": 0
+  },
+  "stress_test_tiers": [
+    {"tier": "Tier 1 (Warmup)", "requests": 20, "workers": 5, "timeout_s": 12},
+    {"tier": "Tier 2 (Classroom Spike)", "requests": 100, "workers": 20, "timeout_s": 12},
+    {"tier": "Tier 3 (Peak Cohort)", "requests": 200, "workers": 40, "timeout_s": 12}
+  ]
+}

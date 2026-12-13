@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <rect width="1200" height="520" fill="#FBF7EE" rx="16"/>
+  <text x="600" y="54" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#18181B" text-anchor="middle">Headless Survey &amp; Data Ingestion Architecture</text>
+  <g transform="translate(60, 100)">
+    <rect x="0" y="0" width="240" height="150" fill="#FFFFFF" stroke="#18181B" stroke-width="3" rx="12"/>
+    <rect x="0" y="0" width="240" height="38" fill="#E0E7FF" stroke="#18181B" stroke-width="3" rx="12"/>
+    <text x="120" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">1. APA Consent Gate</text>
+    <text x="120" y="76" font-family="system-ui, sans-serif" font-size="14" fill="#3F3F46" text-anchor="middle">consent-redesign.html</text>
+    <text x="120" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">Trust Matrix (5-8 min)</text>
+    <text x="120" y="126" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">100% De-identified</text>
+  </g>
+  <line x1="300" y1="175" x2="360" y2="175" stroke="#18181B" stroke-width="3"/>
+  <polygon points="360,175 348,168 348,182" fill="#18181B"/>
+  <g transform="translate(360, 100)">
+    <rect x="0" y="0" width="260" height="150" fill="#FFFFFF" stroke="#18181B" stroke-width="3" rx="12"/>
+    <rect x="0" y="0" width="260" height="38" fill="#FEF3C7" stroke="#18181B" stroke-width="3" rx="12"/>
+    <text x="130" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">2. 5-Stage Survey UI</text>
+    <text x="130" y="76" font-family="system-ui, sans-serif" font-size="14" fill="#3F3F46" text-anchor="middle">index.html + app.js</text>
+    <text x="130" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">220ms Auto-Advance</text>
+    <text x="130" y="126" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">localStorage Auto-Save</text>
+  </g>
+  <line x1="620" y1="175" x2="680" y2="175" stroke="#18181B" stroke-width="3"/>
+  <polygon points="680,175 668,168 668,182" fill="#18181B"/>
+  <g transform="translate(680, 100)">
+    <rect x="0" y="0" width="220" height="150" fill="#FFFFFF" stroke="#18181B" stroke-width="3" rx="12"/>
+    <rect x="0" y="0" width="220" height="38" fill="#DCFCE7" stroke="#18181B" stroke-width="3" rx="12"/>
+    <text x="110" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">3. Headless POST</text>
+    <text x="110" y="76" font-family="system-ui, sans-serif" font-size="14" fill="#3F3F46" text-anchor="middle">/formResponse</text>
+    <text x="110" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">Zero-Server Scaling</text>
+    <text x="110" y="126" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">200+ Concurrent</text>
+  </g>
+  <line x1="900" y1="175" x2="960" y2="175" stroke="#18181B" stroke-width="3"/>
+  <polygon points="960,175 948,168 948,182" fill="#18181B"/>
+  <g transform="translate(960, 100)">
+    <rect x="0" y="0" width="180" height="150" fill="#FFFFFF" stroke="#18181B" stroke-width="3" rx="12"/>
+    <rect x="0" y="0" width="180" height="38" fill="#FCE7F3" stroke="#18181B" stroke-width="3" rx="12"/>
+    <text x="90" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">4. Google Sheets</text>
+    <text x="90" y="76" font-family="system-ui, sans-serif" font-size="14" fill="#3F3F46" text-anchor="middle">SPSS / R / Jamovi</text>
+    <text x="90" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">ANON-XXXX Code</text>
+    <text x="90" y="126" font-family="system-ui, sans-serif" font-size="13" fill="#52525B" text-anchor="middle">Duration Flagging</text>
+  </g>
+  <rect x="60" y="300" width="1080" height="160" fill="#FFFFFF" stroke="#18181B" stroke-width="3" rx="12"/>
+  <text x="90" y="340" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#18181B">Firebase Hosting CDN + Stress Test Verification</text>
+  <text x="90" y="376" font-family="system-ui, sans-serif" font-size="15" fill="#3F3F46">• Static edge delivery via firebase.json with 302 root redirect to consent-redesign.html</text>
+  <text x="90" y="406" font-family="system-ui, sans-serif" font-size="15" fill="#3F3F46">• Cache-Control: max-age=0, no-cache ensures instant protocol updates</text>
+  <text x="90" y="436" font-family="system-ui, sans-serif" font-size="15" fill="#3F3F46">• ThreadPoolExecutor stress_test_protocol.py validates concurrent HTTP 200 ingestion</text>
+</svg>

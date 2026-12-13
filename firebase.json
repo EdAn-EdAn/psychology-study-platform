@@ -1,0 +1,37 @@
+{
+  "hosting": {
+    "site": "psychology2026-v2",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "stress_test.py",
+      "README.md",
+      "*.docx",
+      "*.json",
+      "id-extractor.html",
+      "extracted_questions.json",
+      "svg_preview.html"
+    ],
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "/consent-redesign.html",
+        "type": 302
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "max-age=0, no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}
